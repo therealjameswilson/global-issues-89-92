@@ -1,0 +1,55 @@
+{
+  "format": "gig-2027-packet-backup/v1",
+  "volume": "XXIX — Global Issues",
+  "batch": 3,
+  "register_version": 515,
+  "original_register": "https://frus-global-issues-2027.jagwilson.chatgpt.site/print-packets/register.json",
+  "note": "Exact prior-public packets backed up without replacing the live download links.",
+  "entries": [
+    {
+      "vol": "1989–1992 · XXIX — Global Issues",
+      "kind": "Released archival record",
+      "id": "xxix-squitieri-boskin-climate-scenarios-apr24-1992",
+      "title": "Squitieri to Boskin on negotiating materials, April 24, 1992",
+      "file": "apr27.pdf",
+      "pages": [
+        16,
+        17,
+        18
+      ],
+      "source": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-cea/boskin/meeting_files_2363642/41-bpr-cea-boskin_meetng-08067-055.pdf#page=16",
+      "citation": "Source: Bush Library, George H.W. Bush Presidential Records, Council of Economic Advisers, Michael Boskin Files, Meeting Files, OA/ID 08067, folder 08067-055, “April 1992: 4/27/92 (8:45 am) Meeting. re: UNCED with President & Yeutter” (NAID 492060812), Ray Squitieri to Michael Boskin, “Climate Scenarios,” April 24, 1992. PDF scans 16–18; no classification marking visible.",
+      "scope": "Complete three-page memorandum, including handwritten annotations as found; authorship of the marginal note is not assigned. Administrative reopening sheet at scan 15 is not part of the memorandum. The PRA opening is not declassification.",
+      "reason": "Records the April 21 interagency choices on what the U.S. negotiating team should show, EPA’s objection to deleting a stabilization reference, and matters still requiring Boskin’s intervention.",
+      "packet_url": "https://frus-global-issues-2027.jagwilson.chatgpt.site/print-packets/xxix-squitieri-boskin-climate-scenarios-apr24-1992.pdf",
+      "backup_path": "documents/xxix-squitieri-boskin-climate-scenarios-apr24-1992.pdf",
+      "bytes": 1897543,
+      "sha256": "43f1e771fc35d1385558e12dcd726966289fa0c84a42a74abb3d2d8714f3be03",
+      "provenance_page": 4
+    },
+    {
+      "vol": "1989–1992 · XXIX — Global Issues",
+      "kind": "Released archival record",
+      "id": "xxix-wiener-boskin-unced-followup-aug27-1992",
+      "title": "Wiener to Boskin on post-Rio policy and Senate transmittal, August 27, 1992",
+      "file": "rio.pdf",
+      "pages": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "source": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-cea/boskin/meeting_files_2363642/41-bpr-cea-boskin_meetng-08067-085.pdf#page=4",
+      "citation": "Source: Bush Library, George H.W. Bush Presidential Records, Council of Economic Advisers, Michael Boskin Files, Meeting Files, OA/ID 08067, folder 08067-085, “August 1992: 8/31/92 (2:00 p.m.) PCG Meeting on UNCED with Clayton Yeutter Rm. 472” (NAID 492060842), Jonathan B. Wiener to Michael J. Boskin, “PCG Meeting on UNCED Follow-Up,” August 27, 1992, PDF scans 4–9.",
+      "scope": "Complete six-page memorandum as separately described on the reopening sheet at scan 3. The closing lists “Enclosures”; supporting and background material is interfiled in the parent, but the exact packet boundary is not marked and no separate enclosure is represented here as definitively attached. The memo was opened on expiration of a PRA restriction, not declassified.",
+      "reason": "Shows staff preparing for the first round of post-Rio coordination and weighing when to send the climate convention to the Senate and how its transmittal should describe treaty obligations. It reports options, not an approved decision.",
+      "packet_url": "https://frus-global-issues-2027.jagwilson.chatgpt.site/print-packets/xxix-wiener-boskin-unced-followup-aug27-1992.pdf",
+      "backup_path": "documents/xxix-wiener-boskin-unced-followup-aug27-1992.pdf",
+      "bytes": 3459824,
+      "sha256": "627f244fa8f346ee66638fea9dfa46c3c0831163c14482a6a6ded8f321822e4d",
+      "provenance_page": 7
+    }
+  ]
+}
