@@ -1,0 +1,33 @@
+{
+  "format": "gig-2027-packet-backup/v1",
+  "volume": "XXIX — Global Issues",
+  "batch": 2,
+  "register_version": 514,
+  "original_register": "https://frus-global-issues-2027.jagwilson.chatgpt.site/print-packets/register.json",
+  "note": "Exact prior-public packets backed up without replacing the live download links.",
+  "entries": [
+    {
+      "id": "xxix-bromley-sununu-unced-preparation-apr16-1991",
+      "vol": "1989–1992 · XXIX — Global Issues",
+      "kind": "Released archival record · editorial excerpt",
+      "title": "Bromley briefs Sununu on preparations for the Rio Earth Summit, April 16, 1991",
+      "file": "41-ostp-admin-62058-006.pdf",
+      "pages": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "source": "https://catalog.archives.gov/medialz/presidential-libraries/bush/foia/2005/2005-0336-F/41-ostp-admin-62058-006.pdf#page=2",
+      "citation": "Source: George H. W. Bush Presidential Library, George H. W. Bush Presidential Records, Office of Science and Technology Policy, D. Allan Bromley Files, Global Climate Change Files—Conferences/Meetings, OA/ID 62058, folder 62058-006, “Environment—UNCED [United Nations Conference on Environment and Development i.e. Earth Summit or Rio Summit—June 11–13, 1992],” April 16, 1991 memorandum and April 15 enclosure, PDF scans 2–5.",
+      "reason": "After the Geneva preparatory meeting, OSTP urged tighter White House oversight, clearer U.S. negotiating objectives, and earlier work on the Earth Charter and Agenda 21 drafts. The enclosure treats presidential attendance as undecided.",
+      "scope": "One-page transmittal and three-page policy update (scans 2–5). The folder marker and cited supporting tabs, including position-paper status and schedules, are excluded. No original classification marking visible. The packet does not establish a White House decision.",
+      "packet_url": "https://bush41-global-change.jagwilson.chatgpt.site/documents/xxix-bromley-sununu-unced-preparation-apr16-1991.pdf",
+      "companion_url": "https://bush41-global-change.jagwilson.chatgpt.site/#packet-xxix-bromley-sununu-unced-preparation-apr16-1991",
+      "backup_path": "documents/xxix-bromley-sununu-unced-preparation-apr16-1991.pdf",
+      "bytes": 1894664,
+      "sha256": "4832f228e5854497326eb60ba6f9780f71cedd4dbab7aa111afe739772203c97",
+      "provenance_page": 5
+    }
+  ]
+}
