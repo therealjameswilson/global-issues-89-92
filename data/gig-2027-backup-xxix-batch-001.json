@@ -1,0 +1,51 @@
+{
+  "format": "gig-2027-packet-backup/v1",
+  "volume": "XXIX — Global Issues",
+  "batch": 1,
+  "register_version": 508,
+  "original_register": "https://frus-global-issues-2027.jagwilson.chatgpt.site/print-packets/register.json",
+  "note": "Exact copies of two previously published primary-source print packets. Canonical working source notes and boundary statements are preserved; original site links remain unchanged.",
+  "entries": [
+    {
+      "id": "xxix-yeutter-unced-working-group-charter-jun25-1992",
+      "title": "Yeutter establishes the interagency working group to implement Rio decisions, June 25, 1992",
+      "vol": "1989–1992 · XXIX — Global Issues",
+      "kind": "Released archival record",
+      "file": "41-bpr-cea-bradford_subj-07917-029.pdf",
+      "pages": [
+        4,
+        5
+      ],
+      "source": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-cea/bradford/subject_2363643/41-bpr-cea-bradford_subj-07917-029.pdf#page=4",
+      "citation": "Source: George H.W. Bush Presidential Library, George H.W. Bush Presidential Records, Council of Economic Advisers, David Bradford Files, Subject Files, OA/ID 07917, folder 07917-029, “Environment – UNCED [1 of 3],” NAID 492060023, FOIA 1999-0128-F. Clayton Yeutter, Chairman Pro Tempore, Policy Coordinating Group, memorandum, “The Creation of the Working Group on UNCED,” June 25, 1992, signed; PDF scans 4–5.",
+      "scope": "Complete signed two-page charter; the separate July 6 transmittal (scan 3) and July 7 CEA routing note (scan 2) are excluded. No classification marking visible.",
+      "reason": "Establishes a Cabinet-level mechanism for interagency follow-up, identifies participating offices, and authorizes subgroups. The charter assigns responsibility; it does not show implementation of individual Rio commitments.",
+      "packet_url": "https://bush41-global-change.jagwilson.chatgpt.site/documents/xxix-yeutter-unced-working-group-charter-jun25-1992.pdf",
+      "companion_url": "https://bush41-global-change.jagwilson.chatgpt.site/#packet-xxix-yeutter-unced-working-group-charter-jun25-1992",
+      "backup_path": "documents/xxix-yeutter-unced-working-group-charter-jun25-1992.pdf",
+      "sha256": "a8c868dc6f0afd8244d867a7d342a72371ea2a0e81c35246ed09f14d41d1f4c2",
+      "bytes": 763488,
+      "provenance_page": 3
+    },
+    {
+      "id": "xxix-hill-unced-working-group-transmittal-jul6-1992",
+      "title": "Hill circulates the Rio follow-up charter and requests agency representatives, July 6, 1992",
+      "vol": "1989–1992 · XXIX — Global Issues",
+      "kind": "Released archival record",
+      "file": "41-bpr-cea-bradford_subj-07917-029.pdf",
+      "pages": [
+        3
+      ],
+      "source": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-cea/bradford/subject_2363643/41-bpr-cea-bradford_subj-07917-029.pdf#page=3",
+      "citation": "Source: George H.W. Bush Presidential Library, George H.W. Bush Presidential Records, Council of Economic Advisers, David Bradford Files, Subject Files, OA/ID 07917, folder 07917-029, “Environment – UNCED [1 of 3],” NAID 492060023, FOIA 1999-0128-F. J. French Hill, Executive Secretary, Policy Coordinating Group, memorandum for distribution, “The Creation of the Working Group on UNCED,” July 6, 1992; PDF scan 3.",
+      "scope": "Complete one-page covering memorandum. The separate attached charter is at scans 4–5 and has its own packet; the July 7 CEA routing note is scan 2. No classification marking visible.",
+      "reason": "Shows how the Cabinet-level decision was put into motion: Hill asks agencies to name empowered representatives by July 8 and identifies Teresa Gorman as executive secretary. It does not establish appointments for every agency.",
+      "packet_url": "https://bush41-global-change.jagwilson.chatgpt.site/documents/xxix-hill-unced-working-group-transmittal-jul6-1992.pdf",
+      "companion_url": "https://bush41-global-change.jagwilson.chatgpt.site/#packet-xxix-hill-unced-working-group-transmittal-jul6-1992",
+      "backup_path": "documents/xxix-hill-unced-working-group-transmittal-jul6-1992.pdf",
+      "sha256": "9b78a5f1f1c5de6fa843fa87aaeff3f4bad8e72ef4e7d0fea410f60b42425b75",
+      "bytes": 375217,
+      "provenance_page": 2
+    }
+  ]
+}
